@@ -1,20 +1,20 @@
 {
-  "name": "utils",
-  "package": "utils",
-  "version": "1.0.0",
-  "title": "مكتبة utils — مكتبة utils للغة APL للغة APL",
-  "description": "مكتبة utils للغة APL. كلمات عربية للغة APL تلف حزمة utils.",
-  "entry": "utils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "utils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "utils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-utils"
+ "name": "utils",
+ "package": "utils",
+ "version": "1.0.0",
+ "title": "مكتبة utils للغة APL",
+ "description": "مكتبة utils للغة APL. كلمات عربية للغة APL تلف حزمة utils.",
+ "entry": "utils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "utils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "utils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-utils"
 }
